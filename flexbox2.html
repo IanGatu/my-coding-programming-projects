@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;  
+    }
+    .container{
+        display: grid;
+        grid-template-areas: 
+        "header header header header"
+        "sidebar main main main"
+        "sidebar photos photos button"
+        "footer footer footer footer";
+        grid-template-columns: 2fr 3fr 3fr 2fr;
+        grid-template-rows: 2fr 3fr 3fr 2fr;
+        background-color: rgb(28, 211, 59);
+        grid-gap:5px;
+    }
+    .item{
+        text-align: center;
+        font-size: 30px;
+        color: white;
+        margin: 10px;
+        background-color: brown;
+    }
+    .header{
+        grid-area: header;
+    }
+    .sidebar{
+        grid-area: sidebar;
+    }
+    .main{
+        grid-area: main;
+    }
+    .photos{
+        grid-area: photos;
+    }
+    .button{
+        grid-area: button;
+    }
+    .footer{
+        grid-area: footer;
+    }
+</style>
+<body>
+   <div class="container">
+    <div class="item header">Header</div>
+    <div class="item sidebar">sidebar</div>
+    <div class="item main">Main</div>
+    <div class="item photos">photos</div>
+    <div class="item button">Buy</div>
+    <div class="item footer">Footer</div>
+    
+   </div> 
+</body>
+</html>

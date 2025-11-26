@@ -1,0 +1,90 @@
+button {
+    background-color: #4CAF50; /* Green */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth transition */
+}
+  
+button:hover {
+    background-color: deeppink; /* Darker green */
+    transform: scale(1.05);    /* Slight zoom */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Glow effect */
+}
+
+.container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 300px;}
+      
+.card {
+        padding: 30px;
+        background: deeppink;
+        margin: 10px;
+        border-radius: 60px;
+        color: #FFFFFF;
+}
+.card:hover {
+            background:#4CAF50;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transform: scale(1.05);}
+.container2{
+              display: flex;
+              flex-direction: row;         /* Main axis = horizontal */
+              justify-content: space-evenly; /* Horizontal spacing */
+              align-items: center;         /* Vertical alignment */
+              height: 300px;
+              background:white;
+            }
+            
+.box {
+              background: #4CAF50;
+              color: white;
+              padding: 20px;
+              border-radius: 60px;
+}
+.box:hover {
+              background:deeppink;
+              box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+              transform: scale(1.05);}  
+              
+
+
+              body {
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                background: #f0f0f0;
+              }
+            
+              .calculator {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(3, 1fr);
+                gap: 20px;
+                width: 600px;
+                height: 600px;
+                background-color: #ddd;
+                padding: 20px;
+                box-sizing: border-box;
+              }
+            
+              .number {
+                background-color: #4caf50;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: white;
+                font-size: 24px;
+                border-radius: 8px;
+                font-size: x-large;
+              }
+
+  

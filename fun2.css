@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f0f0f0;
+}
+.calculator {
+  display: grid;
+  grid-template-columns: repeat(5, 10fr);
+  grid-template-rows: repeat(4, 5fr);
+  gap: 5px;
+  width: 500px;
+  height: 500px;
+  background-color:white ;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.number {
+  background-color: green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 24px;
+  border-radius: 8px;
+  font-size: x-large;
+}
+.special:hover {
+    background: rgb(255, 20, 63);
+    transform: scale(1.05);    /* Slight zoom */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    ;
+}
+  
+  

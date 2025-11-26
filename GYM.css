@@ -1,0 +1,107 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+header{
+    text-align: center;
+    font-size: xx-large;
+    color:black;
+    background-color: orangered;
+
+}
+nav{
+    
+    justify-content: center;
+    gap: 30px;
+    margin: 20px;
+    color: black;
+
+}
+nav.a{
+    color: white ;
+    text-decoration: none;
+}
+nav :hover{
+   color:blueviolet;
+    
+}
+body{
+    
+    color:black;
+}
+
+.aboutUs{
+    color: white;
+    text-align: center;
+
+}
+ /* Outer Wrapper */
+.gridRapper {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    
+}
+
+/* Masonry Grid */
+.gridLayout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-auto-rows:masonry;
+    grid-gap: 15px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Grid Items */
+.grid-item {
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between ;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+/* Image Styling */
+.grid-item img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.grid-item > *{
+    flex-grow: 1;
+}
+
+/* Masonry Row Span */
+@media screen and (max-width: 768px) {
+    .gridLayout {
+        grid-template-columns: repeat(auto-fit, minmax(100%, 1fr)); /* Single column on small screens */
+    }
+
+    .grid-item img {
+        height: 200px; /* Smaller image height for mobile */
+    }
+}
+
+.aboutUs{
+    align-items: center;
+    color: green;
+}
+
+.Resources{
+    margin: 30px;
+}
+
+.subResources{
+     text-align: center;
+}

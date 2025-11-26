@@ -1,0 +1,68 @@
+header{
+    background-color:rgb(0, 128, 0);
+    color: white;
+    padding: 0;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+}
+.title{
+    padding-left: 70px;
+
+}
+.alien img{
+    height: 50px;
+    width: 50px;
+    height: 100%;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    padding: 20px;
+
+}
+.container img{
+    max-width: 40%;
+    height: auto;
+    margin-left: 20px;
+    width: 70%;
+
+}
+.container div{
+    flex:1;
+}
+nav{
+    margin-right: 20px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 20px;
+    padding-right: 100px;
+}
+nav a:hover{
+    color: black;
+}
+
+span{
+    color:rgb(28, 252, 28);
+}
+body{
+    background-color: black ;
+    text-align: left;
+    font-family: 'times new roman';
+    color: white;
+    
+}
+footer{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    bottom: 0;
+    width: 100%;
+}

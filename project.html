@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background: #09ea3a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        nav a:hover {
+            color: #4CAF50;
+        }
+        section {
+            padding:20px;
+        }
+        h1, h2 {
+            color: #4CAF50;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        .projects, .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: space-between;
+        }
+        .project, .skill {
+            flex: 1 1 calc(33.333% - 30px);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            border-radius: 5px;
+            background: #f9f9f9;
+            text-align: center;
+        }
+        .project img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+        .center {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 50%;
+            height: 50%;
+            border-radius: 50px;
+            image-resolution: from-image;
+            image-orientation:from-image;
+            image-rendering: from-image;
+            margin:left;
+        
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <img src="image/Screenshot 2025-02-28 090200.png" alt="my photo" width="1000" height="400" class = "center">
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Me Section -->
+    <section id="about" class="container">
+        <h2>About Me</h2>
+        <p>
+            I'm a self-taught web developer with a passion for creating user-friendly and visually appealing websites. 
+            With experience in HTML, CSS, JavaScript, and responsive design, I strive to build projects that not only 
+            look great but also provide excellent user experiences.
+        </p>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="container">
+        <h2>Portfolio</h2>
+        <div class="projects">
+       
+            <div class="project">
+                <img src="https://via.placeholder.com/150" alt="Project 1">
+                <h3>Project 1</h3>
+                <p>A simple website built with HTML and CSS.</p>
+            </div>
+            <div class="project">
+                <img src="https://via.placeholder.com/150" alt="Project 2">
+                <h3>Project 2</h3>
+                <p>An interactive to-do list built using JavaScript.</p>
+            </div>
+            <div class="project">
+                <img src="https://via.placeholder.com/150" alt="Project 3">
+                <h3>Project 3</h3>
+                <p>A responsive portfolio design using Bootstrap.</p>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="container">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill">
+                <h3>HTML</h3>
+                <p>Experienced in building semantic and accessible web pages.</p>
+            </div>
+            <div class="skill">
+                <h3>CSS</h3>
+                <p>Proficient in styling, animations, and responsive design.</p>
+            </div>
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <p>Skilled in creating interactive web components.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container">
+        <h2>Contact Me</h2>
+        <p>If you'd like to collaborate or have any questions, feel free to reach out to me!</p>
+        <ul>
+            <li>Email: <a href="mailto:yourname@example.com">yourname@example.com</a></li>
+            <li>Phone: +123-456-7890</li>
+            <li>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">Your LinkedIn Profile</a></li>
+        </ul>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 [Your Name]. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+p{
+    color: red;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium';
+}
+.happy{
+    color: green;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+.happier{
+    color: blue;
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold y
+}
+#dance{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-style: italic;
+    color: deeppink;
+    font-size: 50px;
+}
+body {
+    background: url(https://images.pexels.com/photos/45201/kitty-cat-kitten-pet-45201.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+ }
+ #search{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+ }
+    
+          
